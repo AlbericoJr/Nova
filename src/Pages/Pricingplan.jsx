@@ -127,10 +127,10 @@ export default function Pricingplan() {
               to="/contact"
               className="text-primary text-3xl lg:text-5xl font-semibold"
             >
-              Info@yourcompany.com
+              alberico14@live.com
             </Link>
             <p className="text-gray-100 text-xl pt-5">
-              123 Business Avenue, Los Angeles, CA 90001, Estados Unidos.
+              Recife, Pernambuco, Brasil.
             </p>
           </div>
           <div className="contact-image">

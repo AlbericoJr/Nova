@@ -83,14 +83,18 @@ export default function TeamDetail() {
                 <span className="text-xl font-semibold">Localização</span>
                 <p className="text-gray-300/80">{member.location}</p>
               </li>
-              <li className="py-4 border-t border-gray-50/20 mt-5 flex justify-between flex-col sm:flex-row gap-3 sm:gap-0">
-                <span className="text-xl font-semibold">E-mail</span>
-                <p className="text-gray-300/80">{member.email}</p>
-              </li>
-              <li className="py-4 border-t border-gray-50/20 mt-5 flex justify-between flex-col sm:flex-row gap-3 sm:gap-0">
-                <span className="text-xl font-semibold">Telefone</span>
-                <p className="text-gray-300/80">{member.phone}</p>
-              </li>
+              {member.email && (
+                <li className="py-4 border-t border-gray-50/20 mt-5 flex justify-between flex-col sm:flex-row gap-3 sm:gap-0">
+                  <span className="text-xl font-semibold">E-mail</span>
+                  <p className="text-gray-300/80">{member.email}</p>
+                </li>
+              )}
+              {member.phone && (
+                <li className="py-4 border-t border-gray-50/20 mt-5 flex justify-between flex-col sm:flex-row gap-3 sm:gap-0">
+                  <span className="text-xl font-semibold">Telefone</span>
+                  <p className="text-gray-300/80">{member.phone}</p>
+                </li>
+              )}
             </ul>
 
             <div className="text-white flex items-center mt-5 gap-5">

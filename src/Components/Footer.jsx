@@ -27,11 +27,9 @@ export default function Footer() {
           <div>
             <h3 className='text-white text-2xl font-semibold mb-3'>Entre em contato</h3>
             <p className='text-gray-400 mb-1'>
-              Baird House, 15–17 St Cross St,<br />
-              Londres EC1N 8UW
+              Recife, Pernambuco, Brasil
             </p>
-            <p className='text-gray-400 mb-1'>+55 (81) 99999-9999</p>
-            <p className='text-gray-400'>info@yourcompany.com</p>
+            <p className='text-gray-400'>alberico14@live.com</p>
           </div>
           {/* Gallery */}
           <div className='flex flex-wrap gap-3 justify-start md:justify-end'>
