@@ -29,7 +29,7 @@ export default function Footer() {
             <p className='text-gray-400 mb-1'>
               Recife, Pernambuco, Brasil
             </p>
-            <p className='text-gray-400'>alberico14@live.com</p>
+            <p className='text-gray-400'>contato@novaagencia.com.br</p>
           </div>
           {/* Gallery */}
           <div className='flex flex-wrap gap-3 justify-start md:justify-end'>
