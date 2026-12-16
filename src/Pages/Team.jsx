@@ -16,8 +16,6 @@ export const teamMembers = [
     img: team1,
     age:  "27 anos",
     location: "São Paulo, Brasil",
-    email: "andre@email.com",
-    phone: "+55 11 99999-9999",
   },
   {
     id: 2,
@@ -26,8 +24,6 @@ export const teamMembers = [
     img: team2,
     age:  "25 anos",
     location: "São José dos Campos, Brasil",
-    email: "maria@email.com",
-    phone: "+55 11 99999-9999",
   },
   {
     id: 3,
@@ -36,8 +32,6 @@ export const teamMembers = [
     img: team3,
     age:  "23 anos",
     location: "São Paulo, Brasil",
-    email: "pedro@email.com",
-    phone: "+55 11 99999-9999",
   },
   {
     id: 4,
@@ -46,8 +40,6 @@ export const teamMembers = [
     img: team4,
     age:  "27 anos",
     location: "Salvador, Brasil",
-    email: "helena@email.com",
-    phone: "+55 11 99999-9999",
   },
   {
     id: 5,
@@ -56,8 +48,6 @@ export const teamMembers = [
     img: team5,
     age:  "20 anos",
     location: "Salvador, Brasil",
-    email: "lucas@email.com",
-    phone: "+55 11 99999-9999",
   },
   {
     id: 6,
@@ -66,8 +56,6 @@ export const teamMembers = [
     img: team6,
     age:  "29 anos",
     location: "São Paulo, Brasil",
-    email: "ana@email.com",
-    phone: "+55 11 99999-9999",
   },
 ]
 
